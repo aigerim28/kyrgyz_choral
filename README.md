@@ -2,7 +2,6 @@
 
 **Harmonizing Kyrgyz folk melodies for mixed choir (SATB) while keeping Kyrgyz melos**
 
-Bachelor thesis project, BSc in Data Science and Intelligent Systems
 Department of Applied Mathematics and Informatics, Faculty of Engineering and Informatics, Ala-Too International University, Bishkek, Kyrgyzstan
 
 **Author:** Aigerim Bekibaeva · [ORCID 0009-0009-0784-9203](https://orcid.org/0009-0009-0784-9203)
