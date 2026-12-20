@@ -1,0 +1,21 @@
+# Copyrighted source material and anything generated from it - never commit
+Data/
+Data.zip
+*.xml
+*.musicxml
+*.mxl
+*.mid
+*.midi
+*.wav
+outputs/clean/
+outputs/satb_scores/
+outputs/listening_test/
+outputs/ratings/
+satb_scores_all.zip
+answer_key_DO_NOT_SHARE.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store

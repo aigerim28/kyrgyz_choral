@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite it as below."
+title: "Kyrgyz AI Choral Sheet Music: harmonizing Kyrgyz folk melodies for mixed choir"
+authors:
+  - family-names: Bekibaeva
+    given-names: Aigerim
+    orcid: "https://orcid.org/0009-0009-0784-9203"
+    affiliation: "Ala-Too International University"
+repository-code: "https://github.com/aigerim28/kyrgyz_choral"
+license: MIT
+date-released: 2026-12-20
+keywords:
+  - automatic harmonization
+  - Kyrgyz folk music
+  - modal harmony
+  - SATB
+  - symbolic music
