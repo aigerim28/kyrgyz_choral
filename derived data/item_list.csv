@@ -1,0 +1,66 @@
+id,title,vinogradov_no,mode_by_final,final_note,key_signature,split,has_lyrics,type
+1,Koshok,1-2,Mixolydian,B,4,dev,True,song
+2,Koshok,1-2,Mixolydian,E,3,dev,True,song
+3,Shyryldang,3-4,Phrygian,E,0,test,True,song
+4,Djaramazan,5-7,Ionian,C,0,dev,True,song
+5,Djaramazan,5-7,Ionian,C,0,dev,True,song
+6,Shyryldang,3-4,Ionian,C,0,test,True,song
+7,Djaramazan,5-7,Ionian,Eb,-3,dev,True,song
+8,Op maida,8-9,Ionian,D,2,dev,True,song
+9,Op maida,8-9,Ionian,G,1,dev,True,song
+10,Bekbekei,10-11,Mixolydian,Ab,-5,dev,True,song
+11,Bekbekei,10-11,Ionian,F,-1,dev,True,song
+12,Bekbekei of kolkhoz,12,Ionian,C,0,dev,True,song
+13,Duman's song,13,Ionian,G,1,dev,True,song
+14,Beshik yry,36-38,Aeolian,Ab,5,test,True,song
+15,Beshik yry,36-38,Ionian,F#,6,test,True,song
+16,Beshik yry,36-38,Aeolian,Eb,-6,test,True,song
+17,Kara teke,39,Ionian,E,4,dev,True,song
+18,Turumtai,40,Dorian,Bb,-4,dev,True,song
+19,Apmanduu chymchyk,41,Phrygian,A,-1,test,True,song
+20,Baldar yry,42-43,Ionian,F,-1,dev,True,song
+21,Baldar yry,42-43,Ionian,G,1,dev,True,song
+22,Selkinchek,44,Ionian,C,0,dev,True,song
+23,Teng tush,45,Ionian,A,3,dev,True,song
+24,Djash burak,46,Phrygian,Ab,4,dev,True,song
+25,Gulgo,47,Ionian,B,5,dev,True,song
+26,Komsomol yry,48,Ionian,E,4,test,True,song
+27,Koichulardyn yry,49,Ionian,C,0,test,True,song
+28,Djylkychynyn yry,50-51,Ionian,E,4,dev,True,song
+29,Djylkychynyn yry,50-51,Mixolydian,Bb,-3,dev,True,song
+30,Arman,53-54,Aeolian,D,-1,dev,True,song
+31,Arman,53-54,Aeolian,C#,4,dev,True,song
+32,Kuigon,55-58,Ionian,D,2,dev,True,song
+33,Kuigon,55-58,Ionian,F,-1,dev,True,song
+34,Kuigon,55-58,Aeolian,D,-1,dev,True,song
+35,Kuigon,55-58,Aeolian,E,1,dev,True,song
+36,Seketbai,59,Ionian,G,1,dev,True,song
+37,Ashyktyk,60,Ionian,G,1,dev,True,song
+38,Djarooker,61,Ionian,G,1,dev,True,song
+39,Ak sai,62,Ionian,G,1,dev,True,song
+40,A koichu,63,Ionian,G,1,dev,True,song
+41,Djashyl gul,64,Ionian,F,-1,dev,True,song
+42,Tangky koshtoshuu,65,Ionian,Eb,-3,dev,True,song
+43,Mergenchi,66,Dorian,B,3,dev,True,song
+44,Chuidun obonu,67,Ionian,C#,-5,dev,True,song
+45,Kuiup ket,68,Ionian,F,-1,dev,True,song
+46,Oi dai,69,Mixolydian,C,-1,test,True,song
+47,Molmolum,70,Ionian,D,2,dev,True,song
+48,Tuigundun ordok aermegi,71,Ionian,Ab,-4,dev,True,song
+49,Leilikan,72,Phrygian,C#,3,test,True,song
+50,Kungotai,73,Ionian,C,0,dev,True,song
+51,Aksyinat,74-75,Ionian,Eb,-3,test,True,song
+52,Aksyinat,74-75,Mixolydian,C,-1,test,True,song
+53,Sakchynyn yry,78,Ionian,C,0,test,True,song
+54,Djoldoshuma,79,Ionian,Bb,-2,test,True,song
+55,Djangy turmush,80,Ionian,G,1,dev,True,song
+56,Sagynam,82,Ionian,F,-1,test,True,song
+57,Ai nuru,83,Aeolian,D,-1,dev,True,song
+58,Kurbuma,84,Ionian,D,2,dev,True,song
+59,Kolhoz bagy,85,Dorian,A,1,test,True,song
+60,Almaga,86,Aeolian,A,0,test,True,song
+61,Men ashyk,87,Ionian,B,5,dev,True,song
+62,Arstanbektin arman kuusu,97,Mixolydian,Ab,-5,test,False,instrumental (komuz / kyl-kyiak)
+63,Alymkan,100,Aeolian,F,-4,dev,False,instrumental (komuz / kyl-kyiak)
+64,Ker ozon,96,Lydian,D,3,test,False,instrumental (komuz / kyl-kyiak)
+65,Bechik yry,98,Mixolydian,C,-1,test,False,instrumental (komuz / kyl-kyiak)

@@ -1,0 +1,25 @@
+metric,comparison,mean A,mean B,W statistic,p,p_holm
+pitch_fidelity,K vs W,1.0,0.9761,0.0,0.0,0.0001
+pitch_fidelity,H vs W,1.0,0.9761,0.0,0.0,0.0001
+pitch_fidelity,H vs K,1.0,1.0,,1.0,1.0
+final_bass_on_final,K vs W,1.0,0.6769,0.0,0.0,0.0
+final_bass_on_final,H vs W,1.0,0.6769,0.0,0.0,0.0
+final_bass_on_final,H vs K,1.0,1.0,,1.0,1.0
+final_chord_on_final,K vs W,1.0,0.6769,0.0,0.0,0.0
+final_chord_on_final,H vs W,1.0,0.6769,0.0,0.0,0.0
+final_chord_on_final,H vs K,1.0,1.0,,1.0,1.0
+foreign_pitch_classes,K vs W,0.0,0.4769,0.0,0.0,0.0
+foreign_pitch_classes,H vs W,0.0,0.4769,0.0,0.0,0.0
+foreign_pitch_classes,H vs K,0.0,0.0,,1.0,1.0
+drone_ratio,K vs W,0.783,0.355,0.0,0.0,0.0
+drone_ratio,H vs W,0.4956,0.355,131.0,0.0,0.0
+drone_ratio,H vs K,0.4956,0.783,1.0,0.0,0.0
+chord_variety,K vs W,0.1933,0.1245,16.0,0.0,0.0
+chord_variety,H vs W,0.1961,0.1245,0.0,0.0,0.0
+chord_variety,H vs K,0.1961,0.1933,428.5,0.591,0.591
+plausibility,K vs W,-2.2752,-1.649,279.0,0.0,0.0
+plausibility,H vs W,-1.1245,-1.649,237.0,0.0,0.0
+plausibility,H vs K,-1.1245,-2.2752,0.0,0.0,0.0
+parallels_per_100,K vs W,0.0452,0.0,0.0,0.3173,0.9519
+parallels_per_100,H vs W,0.0,0.0,,1.0,1.0
+parallels_per_100,H vs K,0.0,0.0452,0.0,0.3173,0.9519
